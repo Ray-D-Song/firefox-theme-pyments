@@ -1,0 +1,52 @@
+{
+  "manifest_version": 2,
+  "name": "Pyments",
+  "version": "1.0.0",
+  "description": "A Firefox theme inspired by the Pygments default style used in the pyments Neovim theme.",
+  "theme": {
+    "colors": {
+      "frame": "#e8e8e8",
+      "frame_inactive": "#eeeeee",
+      "tab_background_text": "#19177C",
+      "tab_selected": "#f8f8f8",
+      "tab_text": "#19177C",
+      "tab_line": "#0000FF",
+      "tab_loading": "#AA22FF",
+      "toolbar": "#f8f8f8",
+      "toolbar_text": "#19177C",
+      "bookmark_text": "#19177C",
+      "icons": "#666666",
+      "icons_attention": "#BA2121",
+      "button_background_hover": "#e0e0e0",
+      "button_background_active": "#d0d0ff",
+      "toolbar_top_separator": "#bbbbbb",
+      "toolbar_bottom_separator": "#bbbbbb",
+      "toolbar_vertical_separator": "#cccccc",
+      "toolbar_field": "#ffffff",
+      "toolbar_field_text": "#000000",
+      "toolbar_field_border": "#bbbbbb",
+      "toolbar_field_focus": "#ffffff",
+      "toolbar_field_text_focus": "#19177C",
+      "toolbar_field_border_focus": "#0000FF",
+      "toolbar_field_highlight": "#d0d0ff",
+      "toolbar_field_highlight_text": "#19177C",
+      "popup": "#ffffff",
+      "popup_text": "#19177C",
+      "popup_border": "#bbbbbb",
+      "popup_highlight": "#d0d0ff",
+      "popup_highlight_text": "#19177C",
+      "sidebar": "#f8f8f8",
+      "sidebar_text": "#000000",
+      "sidebar_border": "#bbbbbb",
+      "sidebar_highlight": "#d0d0ff",
+      "sidebar_highlight_text": "#000000",
+      "ntp_background": "#f8f8f8",
+      "ntp_card_background": "#ffffff",
+      "ntp_text": "#19177C"
+    },
+    "properties": {
+      "color_scheme": "light",
+      "content_color_scheme": "light"
+    }
+  }
+}

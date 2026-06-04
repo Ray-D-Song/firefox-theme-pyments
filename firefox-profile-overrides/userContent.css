@@ -1,0 +1,46 @@
+@-moz-document url("chrome://browser/content/places/bookmarksSidebar.xhtml"),
+               url("chrome://browser/content/places/historySidebar.xhtml"),
+               url-prefix("chrome://browser/content/sidebar/"),
+               url("chrome://browser/content/syncedtabs/sidebar.xhtml") {
+  :root,
+  body,
+  .sidebar-panel {
+    color: #000000 !important;
+    --sidebar-text-color: #000000 !important;
+    --lwt-sidebar-highlight-text-color: #000000 !important;
+    --lwt-sidebar-highlight-background-color: #d0d0ff !important;
+  }
+
+  #sidebar-panel-header,
+  #sidebar-panel-header *,
+  #viewButton,
+  #viewButton *,
+  #search-box,
+  moz-input-search,
+  moz-card,
+  moz-card * {
+    color: #000000 !important;
+  }
+
+  .sidebar-placesTree,
+  .sidebar-placesTreechildren {
+    color: #000000 !important;
+  }
+
+  .sidebar-placesTreechildren::-moz-tree-cell-text,
+  .sidebar-placesTreechildren::-moz-tree-image,
+  .sidebar-placesTreechildren::-moz-tree-twisty {
+    color: #000000 !important;
+    fill: #000000 !important;
+  }
+
+  .sidebar-placesTreechildren::-moz-tree-cell-text(selected),
+  .sidebar-placesTreechildren::-moz-tree-cell-text(selected, focus),
+  .sidebar-placesTreechildren::-moz-tree-image(selected),
+  .sidebar-placesTreechildren::-moz-tree-image(selected, focus),
+  .sidebar-placesTreechildren::-moz-tree-twisty(selected),
+  .sidebar-placesTreechildren::-moz-tree-twisty(selected, focus) {
+    color: #000000 !important;
+    fill: #000000 !important;
+  }
+}

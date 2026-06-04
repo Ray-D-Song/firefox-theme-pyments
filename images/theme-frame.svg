@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="120" viewBox="0 0 1600 120">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3D7B7B"/>
+      <stop offset="25%" stop-color="#0000FF"/>
+      <stop offset="50%" stop-color="#AA22FF"/>
+      <stop offset="75%" stop-color="#BA2121"/>
+      <stop offset="100%" stop-color="#008000"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="120" fill="transparent"/>
+  <rect width="1600" height="3" fill="url(#accent)" opacity="0.8"/>
+</svg>

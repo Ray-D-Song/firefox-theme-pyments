@@ -1,0 +1,22 @@
+/* Force sidebar chrome text to black in the main browser UI. */
+:root {
+  --sidebar-text-color: #000000 !important;
+  --lwt-sidebar-text-color: #000000 !important;
+  --lwt-sidebar-highlight-text-color: #000000 !important;
+  --lwt-sidebar-highlight-background-color: #d0d0ff !important;
+}
+
+#sidebar-box,
+#sidebar,
+#sidebar-header,
+#sidebar-title,
+#viewButton,
+#sidebar-switcher-target {
+  color: #000000 !important;
+}
+
+#sidebar-box {
+  --sidebar-text-color: #000000 !important;
+  --lwt-sidebar-highlight-text-color: #000000 !important;
+  --lwt-sidebar-highlight-background-color: #d0d0ff !important;
+}
